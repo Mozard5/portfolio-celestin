@@ -95,11 +95,11 @@ export default function CertificationsSection({ certifications }: Certifications
             En cours d&apos;apprentissage
           </h3>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-            {[
+            {[/*
               { name: 'CCNA (Cisco Certified Network Associate)', progress: 45, org: 'Cisco' },
               { name: 'CompTIA Security+', progress: 30, org: 'CompTIA' },
               { name: 'AWS Cloud Practitioner', progress: 20, org: 'Amazon Web Services' },
-            ].map(item => (
+            */].map(item => (
               <div key={item.name} className="card p-5">
                 <div className="flex items-center justify-between mb-2">
                   <span className="text-xs font-mono text-brand-500">{item.org}</span>

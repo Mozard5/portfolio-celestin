@@ -144,11 +144,11 @@ export default function HeroSection() {
               <div className="relative w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden
                               border-4 border-brand-500/50 dark:border-brand-400/30
                               shadow-2xl shadow-brand-500/20 animate-pulse-glow">
-                {/* Placeholder avatar with initials */}
-                <div className="w-full h-full bg-gradient-to-br from-brand-900 via-brand-700 to-blue-900
-                                flex items-center justify-center">
-                  <span className="font-display text-7xl font-bold text-white/90">CS</span>
-                </div>
+                <img
+  src="/avatar.jpg"
+  alt="Celestin Soumaoro"
+  className="w-full h-full object-cover"
+/>
               </div>
 
               {/* Floating badges */}

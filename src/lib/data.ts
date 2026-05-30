@@ -10,11 +10,11 @@ export const siteConfig: SiteConfig = {
   ingénieur réseaux et de contribuer à la construction d'infrastructures IT robustes et sécurisées. 
   Curieux, rigoureux et toujours en quête d'apprentissage, je combine théorie académique et 
   pratique terrain pour développer des compétences solides et adaptées aux enjeux technologiques actuels.`,
-  email: 'celestin.soumaoro@email.com',
+  email: 'soumaorocelestin3@email.com',
   location: 'Conakry, Guinée',
-  github: 'https://github.com/celestinsoumaoro',
-  linkedin: 'https://linkedin.com/in/celestinsoumaoro',
-  whatsapp: '+224 000 000 000',
+  github: 'https://github.com/Mozard5',
+  linkedin: 'https://www.linkedin.com/in/celestin-soumaoro-1693013b7',
+  whatsapp: '+224 610739777',
   cvUrl: '/cv-celestin-soumaoro.pdf',
 }
 

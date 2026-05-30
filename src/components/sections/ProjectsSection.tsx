@@ -160,7 +160,7 @@ export default function ProjectsSection({ projects }: ProjectsSectionProps) {
         {/* CTA */}
         <div className="text-center mt-12">
           <a
-            href="https://github.com/celestinsoumaoro"
+            href="https://github.com/Mozard5"
             target="_blank"
             rel="noopener noreferrer"
             className="btn-secondary"
