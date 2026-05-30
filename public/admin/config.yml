@@ -1,0 +1,85 @@
+# ── Decap CMS Configuration ─────────────────────────────────────────────────
+# Remplacez YOUR_GITHUB_REPO par votre nom d'utilisateur/dépôt GitHub
+# Exemple: celestinsoumaoro/portfolio
+
+backend:
+  name: github
+  repo: YOUR_GITHUB_USERNAME/portfolio        # ← Changez ici
+  branch: main
+  base_url: https://celestinsoumaoro.vercel.app   # ← Changez pour votre domaine Vercel
+
+# Activer le mode editorial workflow (brouillons)
+# publish_mode: editorial_workflow
+
+# Dossier de téléchargement des médias
+media_folder: public/images/uploads
+public_folder: /images/uploads
+
+# ── Collections ───────────────────────────────────────────────────────────────
+collections:
+  # ── Projets ────────────────────────────────────────────────────────────────
+  - name: "projects"
+    label: "Projets"
+    label_singular: "Projet"
+    folder: "content/projects"
+    create: true
+    delete: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Titre", name: "title", widget: "string" }
+      - { label: "Description courte", name: "description", widget: "text" }
+      - label: "Catégorie"
+        name: "category"
+        widget: "select"
+        options:
+          - { label: "Réseau",   value: "network" }
+          - { label: "Sysadmin", value: "sysadmin" }
+          - { label: "Sécurité", value: "security" }
+          - { label: "Web",      value: "web" }
+          - { label: "Autre",    value: "other" }
+      - { label: "Technologies (séparées par des virgules)", name: "technologies", widget: "list" }
+      - { label: "Date", name: "date", widget: "datetime", format: "YYYY-MM", date_format: "YYYY-MM", time_format: false }
+      - { label: "URL GitHub", name: "githubUrl", widget: "string", required: false }
+      - { label: "URL Démo", name: "demoUrl", widget: "string", required: false }
+      - { label: "Image", name: "imageUrl", widget: "image", required: false }
+      - { label: "Projet vedette ?", name: "featured", widget: "boolean", default: false }
+      - { label: "Description longue (Markdown)", name: "body", widget: "markdown", required: false }
+
+  # ── Certifications ─────────────────────────────────────────────────────────
+  - name: "certifications"
+    label: "Certifications"
+    label_singular: "Certification"
+    folder: "content/certifications"
+    create: true
+    delete: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Titre", name: "title", widget: "string" }
+      - { label: "Organisme émetteur", name: "issuer", widget: "string" }
+      - { label: "Date d'obtention", name: "date", widget: "datetime", format: "YYYY-MM", date_format: "YYYY-MM", time_format: false }
+      - { label: "Date d'expiration", name: "expiryDate", widget: "datetime", format: "YYYY-MM", date_format: "YYYY-MM", time_format: false, required: false }
+      - { label: "ID du credential", name: "credentialId", widget: "string", required: false }
+      - { label: "URL du credential", name: "credentialUrl", widget: "string", required: false }
+      - { label: "Image / Badge", name: "imageUrl", widget: "image", required: false }
+      - { label: "Description", name: "description", widget: "text", required: false }
+
+  # ── Paramètres du site ─────────────────────────────────────────────────────
+  - name: "settings"
+    label: "Paramètres du site"
+    files:
+      - label: "Informations personnelles"
+        name: "personal"
+        file: "content/settings/personal.json"
+        fields:
+          - { label: "Nom complet", name: "name", widget: "string" }
+          - { label: "Titre", name: "title", widget: "string" }
+          - { label: "Tagline", name: "tagline", widget: "string" }
+          - { label: "Biographie", name: "bio", widget: "text" }
+          - { label: "Email", name: "email", widget: "string" }
+          - { label: "Téléphone", name: "phone", widget: "string", required: false }
+          - { label: "Localisation", name: "location", widget: "string" }
+          - { label: "GitHub URL", name: "github", widget: "string" }
+          - { label: "LinkedIn URL", name: "linkedin", widget: "string" }
+          - { label: "WhatsApp", name: "whatsapp", widget: "string", required: false }
+          - { label: "URL du CV", name: "cvUrl", widget: "string", required: false }
+          - { label: "Photo de profil", name: "avatar", widget: "image", required: false }
